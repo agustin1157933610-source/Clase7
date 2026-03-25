@@ -1,0 +1,14 @@
+C:\Users\Prueba\Documents\CPS\programa\pasantia\bin\Debug\net10.0\pasantia.exe
+C:\Users\Prueba\Documents\CPS\programa\pasantia\bin\Debug\net10.0\pasantia.deps.json
+C:\Users\Prueba\Documents\CPS\programa\pasantia\bin\Debug\net10.0\pasantia.runtimeconfig.json
+C:\Users\Prueba\Documents\CPS\programa\pasantia\bin\Debug\net10.0\pasantia.dll
+C:\Users\Prueba\Documents\CPS\programa\pasantia\bin\Debug\net10.0\pasantia.pdb
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\pasantia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\pasantia.AssemblyInfoInputs.cache
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\pasantia.AssemblyInfo.cs
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\pasantia.csproj.CoreCompileInputs.cache
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\pasantia.dll
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\refint\pasantia.dll
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\pasantia.pdb
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\pasantia.genruntimeconfig.cache
+C:\Users\Prueba\Documents\CPS\programa\pasantia\obj\Debug\net10.0\ref\pasantia.dll

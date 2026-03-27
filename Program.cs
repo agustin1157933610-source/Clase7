@@ -12,27 +12,38 @@ public class Program
 {
     public static void Main()
     {
-        Mecinfo p1 =new Mecinfo
+        Mecinfo p1 = new Mecinfo
         {
-           id='1',
-           grado="CB",
-           nombre="agustin",
-           apellido="acosta",
-           dni = "43915901"
+            id = '1',
+            grado = "CB",
+            nombre = "agustin",
+            apellido = "acosta",
+            dni = "43915901"
         };
         p1.Mostrardatosp();
         p1.Presentarsep();
-     
-    
-        Instrinfo I1 =new Instrinfo
+
+
+        Instrinfo I1 = new Instrinfo
         {
-           id='2',
-           grado="CB",
-           nombre="Valentina",
-           apellido="SILKE",
-           dni = "44543990"
+            id = '2',
+            grado = "CB",
+            nombre = "Valentina",
+            apellido = "SILKE",
+            dni = "44543990"
         };
         I1.Mostrardatosi();
         I1.presentarsei();
+
+        ElmasCrack rdom = new ElmasCrack
+        {
+            id = '3',
+            grado = "SM",
+            nombre = "Rodrigo",
+            apellido = "Dominguez",
+            dni = "44011478"
+        };
+        rdom.Mostrardatosi();
+        rdom.presentarsei();
     }
 }
